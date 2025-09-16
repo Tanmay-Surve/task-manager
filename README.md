@@ -1,7 +1,7 @@
-# 📋 TaskMaster ✨
+# 📋 Task Manager ✨
 *A Simple Task Management RESTful API*
 
-Welcome to **TaskMaster**, a Java Spring Boot application that powers a task management system with a PostgreSQL database running in Docker Compose. Create, manage, and track tasks and users with a clean REST API, complete with validation and error handling. 🚀
+Welcome to **Task Manager**, a Java Spring Boot application that powers a task management system with a PostgreSQL database running in Docker Compose. Create, manage, and track tasks and users with a clean REST API, complete with validation and error handling. 🚀
 
 ---
 
